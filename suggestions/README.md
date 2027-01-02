@@ -1,6 +1,6 @@
 # SpawnCity – Spieler-Vorschläge
 
-Stand 2027-01-01T13:41:21.251Z · 1 Vorschläge · 1 verschiedene
+Stand 2027-01-02T12:15:45.010Z · 1 Vorschläge · 1 verschiedene
 
 ## Häufigste Begriffe
 prostituierten (1) · straße (1) · fehlen (1)
